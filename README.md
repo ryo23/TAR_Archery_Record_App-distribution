@@ -411,17 +411,14 @@ iPad などの横に広い画面で、記録画面が左右 2 列になりまし
 
 ## 📲 ダウンロード
 
-現在、Android版を先行公開しています。
-
 | Platform | Status | Link |
 | :--- | :--- | :--- |
 | **Android (APK)** | **バージョン 1.18.0** | [**最新版をダウンロード**](https://github.com/ryo23/TAR_Archery_Record_App-distribution/releases/latest) |
-| **Android (APK・AI 入り)** | 同じ Release の `_AI.apk` | [**最新版をダウンロード**](https://github.com/ryo23/TAR_Archery_Record_App-distribution/releases/latest) |
-| **iOS (App Store)** | **準備中** | 審査準備中（近日公開予定） |
+| **iOS (App Store)** | 公開中 | [**App Store で見る**](https://apps.apple.com/jp/app/tar-archery-record/id6767753012) |
 
 > [!NOTE]
 > Android版はAPKファイルでの配布となります。インストール時に「不明なアプリのインストール」の許可が必要になる場合があります。
-> 名前に「_AI」が付いた APK は、AI 着弾判定を含む版です。2つは同じアプリなので、1台にはどちらか一方だけが入ります（入れ替えても記録は残ります）。
+> バージョン 1.20.0 から、名前に「_AI」が付いた AI 入りの版の配布をやめました。AI 入りの版を入れている端末には、通常の APK をそのまま上書きで入れられます（同じアプリなので記録は残ります）。
 
 ---
 
