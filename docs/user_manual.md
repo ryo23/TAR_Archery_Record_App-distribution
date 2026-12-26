@@ -1,6 +1,6 @@
 # TAR Archery Record App 操作マニュアル
 
-**バージョン 1.23.0**
+**バージョン 1.24.2**
 
 ---
 
@@ -452,4 +452,4 @@ APIキーは端末内部のデータベースにのみ保存されます。イ�
 
 ---
 
-*TAR Archery Record App v1.23.0 — 操作マニュアル*
+*TAR Archery Record App v1.24.2 — 操作マニュアル*
